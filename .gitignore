@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.codex_tmp_deps/
+node_modules/
+out/
+*.mid
+*.midi

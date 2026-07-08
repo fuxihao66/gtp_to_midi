@@ -1,0 +1,24 @@
+{
+  "name": "gtp_to_midi",
+  "version": "1.0.0",
+  "description": "Split a classic Guitar Pro file into one MIDI file per track, with articulation handling intended for Solemn Tones Odin III.",
+  "main": "gp_to_odin_midi.js",
+  "scripts": {
+    "convert": "node gp_to_odin_midi.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fuxihao66/gtp_to_midi.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/fuxihao66/gtp_to_midi/issues"
+  },
+  "homepage": "https://github.com/fuxihao66/gtp_to_midi#readme",
+  "dependencies": {
+    "@coderline/alphatab": "^1.8.4"
+  }
+}

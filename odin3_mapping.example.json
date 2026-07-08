@@ -1,0 +1,36 @@
+{
+  "articulation_mode": "swift",
+  "midi_channel": 0,
+  "program": null,
+  "normal_velocity_range": [72, 96],
+  "swift_velocities": {
+    "dead": 18,
+    "palm_mute": 34,
+    "natural_harmonic": 112,
+    "pinch_harmonic": 124
+  },
+  "duration_scale": {
+    "dead": 0.35,
+    "staccato": 0.5
+  },
+  "keyswitch_velocity": 100,
+  "keyswitch_duration_ticks": 60,
+  "keyswitch_lead_ticks": 12,
+  "hold_keyswitches": false,
+  "keyswitches": {
+    "normal": null,
+    "dead": null,
+    "palm_mute": null,
+    "staccato": null,
+    "slide": null,
+    "hammer": null,
+    "bend": null,
+    "natural_harmonic": null,
+    "pinch_harmonic": null,
+    "tremolo_picking": null,
+    "vibrato": null,
+    "tap": null,
+    "slap": null,
+    "pop": null
+  }
+}
